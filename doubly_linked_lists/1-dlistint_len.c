@@ -1,7 +1,8 @@
 #include "lists.h"
 
 /**
- * dlistint_len - renvoie le nombre d'éléments d'une liste doublement chaînée
+ * dlistint_len - renvoie le nombre d'éléments
+ * d'une liste doublement chaînée
  * @h: pointeur vers le premier noeud de la liste
  *
  * Return: nombre de noeuds dans la liste (0 si la liste est vide)
