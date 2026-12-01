@@ -20,18 +20,7 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 
 	/* Index 0 : le nouveau noeud devient la tête */
 	if (idx == 0)
-	{
-		new = malloc(sizeof(dlistint_t));
-		if (new == NULL)
-			return (NULL);
-		new->n = n;
-		new->prev = NULL;
-		new->next = *h;
-		if (*h != NULL)
-			(*h)->prev = new;
-		*h = new;
-		return (new);
-	}
+		return (add_dnodeint(h, n));
 
 	/* On cherche le noeud situé juste avant l'index demandé */
 	node = *h;
