@@ -28,7 +28,7 @@ unsigned long int hash_djb2(const unsigned char *str)
  *
  * int main(void)
  * {
- * 	printf("%lu\n", hash_djb2((const unsigned char *)"betty"));
- * 	return (EXIT_SUCCESS);
+ *  printf("%lu\n", hash_djb2((const unsigned char *)"betty"));
+ *  return (EXIT_SUCCESS);
  * }
  */
