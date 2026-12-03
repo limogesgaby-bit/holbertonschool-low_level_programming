@@ -1,5 +1,9 @@
 #ifndef HASH_TABLES_H
 #define HASH_TABLES_H
+#ifndef HASH_TABLES_H
+#define HASH_TABLES_H
+
+#include <stdlib.h>
 
 /**
  * struct hash_node_s - noeud d'une table de hachage
